@@ -25,7 +25,7 @@ type Props = {
 export default function TiltCard({ title, text, icon, items, footer, index, className }: Props) {
   return (
     <div className={cn(styles.parent, className)} data-no-halo>
-      <div className={styles.card}>
+      <div className={cn(styles.card, !items?.length && styles.compact)}>
         <div className={styles.logo} aria-hidden="true">
           <span className={cn(styles.circle, styles.circle1)} />
           <span className={cn(styles.circle, styles.circle2)} />
